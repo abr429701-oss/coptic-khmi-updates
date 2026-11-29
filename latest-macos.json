@@ -1,13 +1,13 @@
 {
-  "version": "1.0.18",
-  "notes": "تصدير PDF من داخل التطبيق، والضغط على الإشعار يفتح التطبيق، وتسجيل الجهاز في قائمة الإشعارات مثل أندرويد، ونقل المفضلة والسجل تلقائيا من نسخة إلكترون القديمة، وتصحيح اتجاه الواجهة ليطابق أندرويد في كل اللغات. الكتاب المقدس مضغوط ويعمل بدون إنترنت كالعادة.",
+  "version": "1.0.19",
+  "notes": "إصلاح الكتاب المقدس بدون إنترنت: يُقرأ النص الآن مباشرة من ملفات التطبيق المدمجة دون أي اتصال شبكي، ويعمل الكتاب كاملاً بدون إنترنت كما يجب. الكتاب المقدس مضغوط ومدمج داخل التطبيق كالعادة.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.18/Coptic-Khmi-1.0.18-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.18/Coptic-Khmi-1.0.18-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.19/Coptic-Khmi-1.0.19-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.19/Coptic-Khmi-1.0.19-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "c8fdd5a197dc3e7cfb8ea19977fdf8cf80c0ad8f005605dd3f385e684fd88ecf",
-    "arm64": "5c4cae813364271cd7233e9285c561e697225dec06501f1405ef296fdf0198ae"
+    "x64": "db47f6ddaf84d4b5e10be3ac9e12fe20fcad87ea39f5d77b3142b9044ef8baf7",
+    "arm64": "6ed2d9b6f41fe34da88502fd9a94bb7bb9eab6cd4163297bbbf7be5861848874"
   },
   "publishedAt": "2026-11-29"
 }
