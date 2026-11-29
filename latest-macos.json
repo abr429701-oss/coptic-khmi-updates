@@ -1,13 +1,13 @@
 {
-  "version": "1.0.19",
-  "notes": "إصلاح الكتاب المقدس بدون إنترنت: يُقرأ النص الآن مباشرة من ملفات التطبيق المدمجة دون أي اتصال شبكي، ويعمل الكتاب كاملاً بدون إنترنت كما يجب. الكتاب المقدس مضغوط ومدمج داخل التطبيق كالعادة.",
+  "version": "1.0.20",
+  "notes": "إصلاح اتجاه النصوص على سطح المكتب لتطابق أندرويد بالضبط: في الكتاب المقدس يلتصق النص العربي باليمين والإنجليزي باليسار، وتوحيد الاتجاهات في كل الشاشات متعددة اللغات.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.19/Coptic-Khmi-1.0.19-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.19/Coptic-Khmi-1.0.19-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.20/Coptic-Khmi-1.0.20-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.20/Coptic-Khmi-1.0.20-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "db47f6ddaf84d4b5e10be3ac9e12fe20fcad87ea39f5d77b3142b9044ef8baf7",
-    "arm64": "6ed2d9b6f41fe34da88502fd9a94bb7bb9eab6cd4163297bbbf7be5861848874"
+    "x64": "16cfcf6c7586312257677422fb318515c8756283e34888b7005ad53ea2fdae47",
+    "arm64": "ef693c9b61f15f3b26250ef270b7cc144e9610bd3944dd0fc7fe98b179be5a1f"
   },
-  "publishedAt": "2026-11-29"
+  "publishedAt": "2026-11-30"
 }
