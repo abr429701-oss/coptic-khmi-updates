@@ -1,13 +1,13 @@
 {
-  "version": "1.0.22",
-  "notes": "الاتجاه والقوائم في كل الشاشات بقت زي نسخة الآيفون المعتمدة بالظبط (عربي من اليمين للشمال)، وصوت الجرس بيشتغل مع شاشة البداية زي الأندرويد. مفيش أي تغيير تاني.",
+  "version": "1.0.23",
+  "notes": "الزيب بقى فيه ملف التطبيق بس: الواجهة والكتاب المقدس بقوا جوه التطبيق نفسه، مفيش ملفات ظاهرة تانية. القراءة أوفلاين زي ما هي.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.22/Coptic-Khmi-1.0.22-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.22/Coptic-Khmi-1.0.22-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "304bcd492c0df5621222e13f81ca23a0c5ed24d47aade7c249e528fb2635d155",
-    "arm64": "6994ec798fb857b86840e9bb7f4d52eefc98dfd842132bce4aa0f087edbac1b7"
+    "x64": "b931a8ac17facc3b35a576ab39309dd281a71baee6acfca8cd663f31e9cb0a72",
+    "arm64": "09e6e7cead453a62451e9df86061e3fb4fcaf79f8f8de12b511c70f51a82eb05"
   },
-  "publishedAt": "2026-12-01"
+  "publishedAt": "2026-12-02"
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.22",
-  "notes": "الاتجاه والقوائم في كل الشاشات بقت زي نسخة الآيفون المعتمدة بالظبط (عربي من اليمين للشمال)، وصوت الجرس بيشتغل مع شاشة البداية زي الأندرويد. مفيش أي تغيير تاني.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.22/Coptic-Khmi-1.0.22-win-x64.zip",
-  "sha256": "06cf29ddccc6a7a3f9d468b846b73a0834f563afab69e3fb58eeac0e420473aa",
-  "publishedAt": "2026-12-01"
+  "version": "1.0.23",
+  "notes": "الزيب بقى فيه ملف التطبيق بس: الواجهة والكتاب المقدس بقوا جوه التطبيق نفسه، مفيش ملفات ظاهرة تانية. القراءة أوفلاين زي ما هي.",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-win-x64.zip",
+  "sha256": "cefc31f8186b2363094763c936356ff3b1fff45a16a779b40a020be07e47e432",
+  "publishedAt": "2026-12-02"
 }
