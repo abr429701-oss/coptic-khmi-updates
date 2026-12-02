@@ -1,13 +1,13 @@
 {
-  "version": "1.0.25",
-  "notes": "إصلاح اتجاه عناوين الخانات في شاشات الشهادات (محاذاة يمين بالعربي)، زي إصلاح الآيفون بالظبط.",
+  "version": "1.0.26",
+  "notes": "استئناف تحميل الصوتيات بعد التحديث (نفس إصلاح الآيفون): اللي نزل قبل كده يكمّل من غير ما يتحمّل من الأول. وشرح تشغيل الماك (عربي + إنجليزي) جوه ملف الماك.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.25/Coptic-Khmi-1.0.25-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.25/Coptic-Khmi-1.0.25-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.26/Coptic-Khmi-1.0.26-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.26/Coptic-Khmi-1.0.26-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "2de6961261c465f301c0a94760b3fc9635f7ccddd793cc75986b72cda5d65d1c",
-    "arm64": "1c0a2b444d2dd28dd3cb3755f60125791971122b97697d3693e4c40e19671200"
+    "x64": "8d7ea4d974aaad18dd803e5d7a0b5ed09002c18289bd7cb7ef2c15a5c7bc2024",
+    "arm64": "dcb4079a173f5e337ce0a7df62c10e25a7c4079242d69127563f5cd76ef2672c"
   },
   "publishedAt": "2026-12-02"
 }
