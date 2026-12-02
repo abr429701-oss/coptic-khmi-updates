@@ -1,13 +1,13 @@
 {
-  "version": "1.0.23",
-  "notes": "الزيب بقى فيه ملف التطبيق بس: الواجهة والكتاب المقدس بقوا جوه التطبيق نفسه، مفيش ملفات ظاهرة تانية. القراءة أوفلاين زي ما هي.",
+  "version": "1.0.24",
+  "notes": "إصلاح خطأ السيرفر في شهادات قسم التعلم على الكمبيوتر، زي إصلاح الآيفون بالظبط.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.24/Coptic-Khmi-1.0.24-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.24/Coptic-Khmi-1.0.24-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "b931a8ac17facc3b35a576ab39309dd281a71baee6acfca8cd663f31e9cb0a72",
-    "arm64": "09e6e7cead453a62451e9df86061e3fb4fcaf79f8f8de12b511c70f51a82eb05"
+    "x64": "9e0debc76f4b419cb7386aa44c0fe15fe77c2a5690bd0a9edc71cefda8e873f1",
+    "arm64": "6728854492268f1702fd6d8824ed4221faeb948e2dcf29fdfed8bf7e8d739c21"
   },
   "publishedAt": "2026-12-02"
 }

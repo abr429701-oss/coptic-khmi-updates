@@ -1,7 +1,7 @@
 {
-  "version": "1.0.23",
-  "notes": "الزيب بقى فيه ملف التطبيق بس: الواجهة والكتاب المقدس بقوا جوه التطبيق نفسه، مفيش ملفات ظاهرة تانية. القراءة أوفلاين زي ما هي.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.23/Coptic-Khmi-1.0.23-linux-x64.zip",
-  "sha256": "60e63759c7d73a63b793ef78049bb8af35ae02df75d3ab8241e53da091f43c1b",
+  "version": "1.0.24",
+  "notes": "إصلاح خطأ السيرفر في شهادات قسم التعلم على الكمبيوتر، زي إصلاح الآيفون بالظبط.",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.24/Coptic-Khmi-1.0.24-linux-x64.zip",
+  "sha256": "f4d0918a2e62dc37a01ce405347c20c59d57643d1b1737c315459801cfdfac5e",
   "publishedAt": "2026-12-02"
 }
