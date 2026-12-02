@@ -1,7 +1,7 @@
 {
-  "version": "1.0.24",
-  "notes": "إصلاح خطأ السيرفر في شهادات قسم التعلم على الكمبيوتر، زي إصلاح الآيفون بالظبط.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.24/Coptic-Khmi-1.0.24-win-x64.zip",
-  "sha256": "76e7f7d009fec8d214d6f60f5d21c8fca6cc2574dab679e911de950b7af433e2",
+  "version": "1.0.25",
+  "notes": "إصلاح اتجاه عناوين الخانات في شاشات الشهادات (محاذاة يمين بالعربي)، زي إصلاح الآيفون بالظبط.",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.25/Coptic-Khmi-1.0.25-win-x64.zip",
+  "sha256": "4bac821a089804798fa191ccb414b36706aff313b5624f71e89e8a4785bdb3c6",
   "publishedAt": "2026-12-02"
 }
