@@ -1,7 +1,7 @@
 {
-  "version": "1.0.27",
-  "notes": "إصلاح الكيبورد على الماك (الكتابة كانت واقفة). وإصلاحات الصوتيات زي الآيفون: قائمة محدثة (15,022 ملف)، استئناف بعد التحديث، والتحميل شغال على أي شاشة.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.27/Coptic-Khmi-1.0.27-linux-x64.zip",
-  "sha256": "c43a16bd16320e6d12e1c0f9995fd600a14fefe1bac6893a5ef5e8a23ddf25e5",
-  "publishedAt": "2026-12-02"
+  "version": "1.0.28",
+  "notes": "إصلاح الكيبورد القبطي على الكمبيوتر: حروف اللوحة القبطية كانت مش بتستجيب للضغط على ويندوز/ماك/لينكس. ولينكس بقى فيه ملفات تعليمات ومشغّل بيثبّت مكتبة WebKit لو ناقصة.",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.28/Coptic-Khmi-1.0.28-linux-x64.zip",
+  "sha256": "33eec3d43b857670ee20345979a35a426ad551e04b5d151dc261853d3706e9dc",
+  "publishedAt": "2026-12-03"
 }
