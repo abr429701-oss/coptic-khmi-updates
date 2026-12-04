@@ -1,13 +1,13 @@
 {
-  "version": "1.0.28",
-  "notes": "إصلاح الكيبورد القبطي على الكمبيوتر: حروف اللوحة القبطية كانت مش بتستجيب للضغط على ويندوز/ماك/لينكس. ولينكس بقى فيه ملفات تعليمات ومشغّل بيثبّت مكتبة WebKit لو ناقصة.",
+  "version": "1.0.34",
+  "notes": "زرار التحميل بقى بيقول «التحميل مكتمل» لما الصوتيات تخلص ١٠٠٪، وبيسألك الأول قبل ما ينزّل تاني. وكمان إصلاح إن التطبيق كان بيبدأ تحميل من نسخة قديمة من القاموس لو الإنترنت مقفول.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.28/Coptic-Khmi-1.0.28-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.28/Coptic-Khmi-1.0.28-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.34/Coptic-Khmi-1.0.34-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.34/Coptic-Khmi-1.0.34-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "ddbcfcfa691d632cdc21baa9efaa06b1de1bc951ff05645261be6a252a997205",
-    "arm64": "c5f4729b6e9ecb6c7fee0d768e4a9157bec06fa0f801e562f8d236e698134834"
+    "x64": "5cff35490aa7da2ec56748bb62130d981cbfc89b8a166de2244481899993c801",
+    "arm64": "e8c0280043887d6cc2b94c73a6c0cc951dc3d5be4ae5df826bfcd59139e72660"
   },
-  "publishedAt": "2026-12-03"
+  "publishedAt": "2026-12-04"
 }
