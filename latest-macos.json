@@ -1,13 +1,13 @@
 {
-  "version": "1.0.39",
-  "notes": "زرار التبرع بقى في صفحة «عن التطبيق»: إنستاباي، Ko-fi، أو تحويل بنكي — نفس طرق الدعم اللي على الموقع.",
+  "version": "1.0.40",
+  "notes": "زرار التبرع بقى صف عادي في صفحة «عن التطبيق» زي باقي الصفوف، من غير برواز، وبيفتح لوحة الدعم (إنستاباي، Ko-fi، أو تحويل بنكي).",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.39/Coptic-Khmi-1.0.39-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.39/Coptic-Khmi-1.0.39-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "5834357ec35f54a205ba2408a8f291870f952c4fa1d5a212f1f86bc262a1e265",
-    "arm64": "bdacff6d157dc712688c927a05c9211742f340ecc3790b7552816e6f2f1341a4"
+    "x64": "692b7fedb85ec9caea5e977b3ee21f6e96d664b2ba1a4a656aa732396fd28431",
+    "arm64": "3523338518acf744140b7815d7a61a751f4be636f24a7a794f6c33e5c4933431"
   },
   "publishedAt": "2026-12-10"
 }

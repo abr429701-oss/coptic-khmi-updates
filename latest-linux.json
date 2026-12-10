@@ -1,7 +1,7 @@
 {
-  "version": "1.0.39",
-  "notes": "زرار التبرع بقى في صفحة «عن التطبيق»: إنستاباي، Ko-fi، أو تحويل بنكي — نفس طرق الدعم اللي على الموقع.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.39/Coptic-Khmi-1.0.39-linux-x64.zip",
-  "sha256": "e63fe7661995594358253688115d17da93422f646e69821250ede2b2e5c1d32c",
+  "version": "1.0.40",
+  "notes": "زرار التبرع بقى صف عادي في صفحة «عن التطبيق» زي باقي الصفوف، من غير برواز، وبيفتح لوحة الدعم (إنستاباي، Ko-fi، أو تحويل بنكي).",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-linux-x64.zip",
+  "sha256": "52d0c816ceebcff236a9142655155e25d8ab589e7c3e8a808855a59113ef7e0e",
   "publishedAt": "2026-12-10"
 }
