@@ -1,13 +1,13 @@
 {
-  "version": "1.0.36",
-  "notes": "لو التنزيل جوه التطبيق فشل، التطبيق دلوقتي بيجرّب طريقة تانية تلقائي ويقولك السبب الحقيقي، وفيه زرار للتنزيل من المتصفح.",
+  "version": "1.0.39",
+  "notes": "زرار التبرع بقى في صفحة «عن التطبيق»: إنستاباي، Ko-fi، أو تحويل بنكي — نفس طرق الدعم اللي على الموقع.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.36/Coptic-Khmi-1.0.36-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.36/Coptic-Khmi-1.0.36-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.39/Coptic-Khmi-1.0.39-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.39/Coptic-Khmi-1.0.39-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "6b42cf4236e78d60811665046a232afe473abd37e996fdd0085dff54470787a9",
-    "arm64": "f8b22557e4d2669ba54e2e50f32503954544a00ddec83d804c220a7d0cafc50e"
+    "x64": "5834357ec35f54a205ba2408a8f291870f952c4fa1d5a212f1f86bc262a1e265",
+    "arm64": "bdacff6d157dc712688c927a05c9211742f340ecc3790b7552816e6f2f1341a4"
   },
-  "publishedAt": "2026-12-05"
+  "publishedAt": "2026-12-10"
 }
