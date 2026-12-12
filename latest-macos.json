@@ -1,13 +1,13 @@
 {
-  "version": "1.0.41",
-  "notes": "منقول من أندرويد: الباركود بيوصّل على صفحة التحميلات بلغة التطبيق، وباركود جوه ملف الإكسل، ورسالة مشاركة جديدة، وصف التحميل بقى لجميع الأنظمة، ومكان صف التبرع، وقايمتين في لوحة الأدمن، وميعاد الكلمة اليومية 12:30.",
+  "version": "1.0.42",
+  "notes": "زر المشاركة بقى بينسخ نص المشاركة ويقول إنه اتنسخ لو المتصفح مش بيدعم المشاركة، بدل ما ميعملش حاجة.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.41/Coptic-Khmi-1.0.41-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.41/Coptic-Khmi-1.0.41-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.42/Coptic-Khmi-1.0.42-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.42/Coptic-Khmi-1.0.42-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "0986691fc09554785d75749fe3a18601bb3e5d87dd52f0e75fa1158a0d311c60",
-    "arm64": "659694ca94bf3ddedd07f6741e54807e345b3871e11c7337eba08337e1c96f0f"
+    "x64": "3287a9e7825416074eb7fb96fd2d51bdc5658f91e4fa9a95edcad089becc3598",
+    "arm64": "99a8f9ab9deedab29b2acac5e7a3c5cbcf7fc5e0aa2a489c147cd6acb570bae0"
   },
   "publishedAt": "2026-12-12"
 }
