@@ -1,13 +1,13 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "notes": "منقول من أندرويد: الباركود بيوصّل على صفحة التحميلات بلغة التطبيق، وباركود جوه ملف الإكسل، ورسالة مشاركة جديدة، وصف التحميل بقى لجميع الأنظمة، ومكان صف التبرع، وقايمتين في لوحة الأدمن، وميعاد الكلمة اليومية 12:30.",
   "url": {
-    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-mac-x64.zip",
-    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-mac-arm64.zip"
+    "x64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.41/Coptic-Khmi-1.0.41-mac-x64.zip",
+    "arm64": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.41/Coptic-Khmi-1.0.41-mac-arm64.zip"
   },
   "sha256": {
-    "x64": "a62efb2d10b88520efb1d84bfecc2b17d95f3e378e77006fc90f9f88ce9a2d5b",
-    "arm64": "521aa224f7e36b7cd180e4a34da80de4521f802daf8808d13f66d3d59b62bd54"
+    "x64": "0986691fc09554785d75749fe3a18601bb3e5d87dd52f0e75fa1158a0d311c60",
+    "arm64": "659694ca94bf3ddedd07f6741e54807e345b3871e11c7337eba08337e1c96f0f"
   },
   "publishedAt": "2026-12-12"
 }

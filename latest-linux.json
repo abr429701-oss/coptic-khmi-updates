@@ -1,7 +1,7 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "notes": "منقول من أندرويد: الباركود بيوصّل على صفحة التحميلات بلغة التطبيق، وباركود جوه ملف الإكسل، ورسالة مشاركة جديدة، وصف التحميل بقى لجميع الأنظمة، ومكان صف التبرع، وقايمتين في لوحة الأدمن، وميعاد الكلمة اليومية 12:30.",
-  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.40/Coptic-Khmi-1.0.40-linux-x64.zip",
-  "sha256": "60226d1c8952373e1a9b8be71830fe0383db074f3775b1c95d04ad9fcfb647b7",
+  "url": "https://github.com/abr429701-oss/coptic-khmi-updates/releases/download/v1.0.41/Coptic-Khmi-1.0.41-linux-x64.zip",
+  "sha256": "78acde32abdde10159e01e4181fee001e83a9ac03dc2320ace41306ab5007296",
   "publishedAt": "2026-12-12"
 }
